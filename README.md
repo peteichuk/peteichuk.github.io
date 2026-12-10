@@ -1,4 +1,4 @@
-# Michael Peteichuk
+# Mykhailo Peteichuk
 
 **Senior Frontend Developer** · [Website](https://peteichuk.github.io/) · [LinkedIn](https://www.linkedin.com/in/peteichuk) · [GitHub](https://github.com/peteichuk) · [CV](resume/CV.pdf)
 
