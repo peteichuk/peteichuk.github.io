@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://peteichuk.github.io/sitemap.xml
+Sitemap: https://peteichuk.github.io/band-rehearsal-helper/sitemap.xml
