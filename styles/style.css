@@ -1,5 +1,103 @@
-@charset "UTF-8";
+:root {
+  --bg: #ffffff;
+  --text: #1a2233;
+  --line: #e3e7ee;
+  --accent: #2563eb;
+}
 
-@import "reset.css";
-@import "spinner.css";
-@import "main-page.css";
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #11141a;
+    --text: #e6e9ef;
+    --line: #272d38;
+    --accent: #6d9bff;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--text);
+  font: 1rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+main, footer {
+  width: 100%;
+  max-width: 46rem;
+  margin: auto;
+  padding: 0 1.25rem;
+}
+
+a { color: var(--accent); }
+
+h1, h2 { line-height: 1.25; }
+h1 { margin: 0; font-size: clamp(1.75rem, 6vw, 2.5rem); }
+h2 {
+  margin: 0 0 1rem;
+  color: var(--accent);
+  font-size: .85rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 4rem 0 3rem;
+}
+.hero p { margin: .25rem 0; }
+.photo { border-radius: 50%; flex-shrink: 0; }
+.role { color: var(--accent); font-size: 1.2rem; font-weight: 600; }
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: 1rem;
+}
+
+.button {
+  display: inline-block;
+  padding: .45rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+  color: var(--text);
+  font-weight: 500;
+  text-decoration: none;
+}
+.button:hover { border-color: var(--accent); }
+.button.primary { background: #2563eb; border-color: #2563eb; color: #fff; }
+.button.primary:hover { background: #1d4ed8; }
+
+section {
+  padding: 2rem 0;
+  border-top: 1px solid var(--line);
+}
+section p { margin: 0 0 .5rem; }
+
+footer {
+  width: calc(100% - 2.5rem);
+  max-width: 43.5rem;
+  margin: 0 auto;
+  padding: 0;
+  text-align: center;
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-top: 1px solid var(--line);
+  font-size: .9rem;
+  opacity: .7;
+}
+
+.not-found { text-align: center; }
+.not-found img { max-width: 100%; height: auto; }
+
+@media (max-width: 36rem) {
+  .hero { flex-direction: column; text-align: center; padding-top: 2.5rem; }
+  .links { justify-content: center; }
+}
