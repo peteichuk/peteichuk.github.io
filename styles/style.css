@@ -26,6 +26,12 @@
 
 * { box-sizing: border-box; }
 
+/* Stop iPhone Safari from enlarging text in landscape. */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
 body {
   margin: 0;
   min-height: 100vh;
@@ -165,12 +171,16 @@ footer {
 .card strong { font-size: 1.1rem; }
 .host { margin-top: .4rem; color: var(--accent); font-size: .875rem; overflow-wrap: anywhere; }
 
-.card:hover, .card:focus-visible {
-  translate: 0 -3px;
-  border-color: var(--accent);
-  box-shadow: 0 8px 24px rgb(0 0 0 / .1);
+.card:focus-visible { border-color: var(--accent); }
+/* Only with a real pointer: on touch screens hover sticks after a tap. */
+@media (hover: hover) {
+  .card:hover {
+    translate: 0 -3px;
+    border-color: var(--accent);
+    box-shadow: 0 8px 24px rgb(0 0 0 / .1);
+  }
+  .card:hover img { rotate: -5deg; scale: 1.08; }
 }
-.card:hover img, .card:focus-visible img { rotate: -5deg; scale: 1.08; }
 .card:active { translate: 0 0; }
 
 .button { transition: translate .2s, border-color .2s, background-color .2s; }
