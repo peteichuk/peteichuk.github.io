@@ -202,8 +202,12 @@ footer {
   * { transition: none !important; }
 }
 
+@media (max-width: 45rem) {
+  .cards { grid-template-columns: minmax(0, 1fr); }
+}
+
 @media (max-width: 36rem) {
-  .cards, .skill { grid-template-columns: minmax(0, 1fr); }
+  .skill { grid-template-columns: minmax(0, 1fr); }
   .hero { flex-direction: column; text-align: center; padding-top: 2.5rem; }
   .links { justify-content: center; }
 }
