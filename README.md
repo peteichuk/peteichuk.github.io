@@ -1,15 +1,21 @@
 # Mykhailo Peteichuk
 
-**Senior Frontend Developer** · [Website](https://peteichuk.github.io/) · [LinkedIn](https://www.linkedin.com/in/peteichuk) · [GitHub](https://github.com/peteichuk) · [CV](resume/CV.pdf)
+**Senior Frontend Engineer** · [Website](https://peteichuk.github.io/) · [LinkedIn](https://www.linkedin.com/in/peteichuk) · [GitHub](https://github.com/peteichuk) · [CV](resume/CV.pdf)
 
 ## About me
 
-Frontend developer with 10+ years in JavaScript and TypeScript (Angular, React, Next.js), including 4+ years as a team lead.
+Senior Frontend Engineer with 10+ years of experience building web applications, 4+ of them as a team lead.
 
-I build and optimize large web applications and internal developer tools, plan frontend architecture and modernize legacy code. I also mentor developers, review code and take part in hiring. I care about clean, tested code and use AI tools daily.
+I take products from idea to production and own the architecture, quality and delivery. When something slows a product or a team down, I propose a solution and build it. I use AI-assisted development daily to ship faster and have rolled it out across a team.
 
-**Main tools:** TypeScript, Angular, RxJS, React, Next.js, Tailwind CSS, Node.js, Cypress, Docker.
+Open to new roles on-site, hybrid or remote, preferably B2B.
+
+**Core:** TypeScript, JavaScript, Angular, RxJS, React, Next.js, Node.js, Tailwind CSS, CSS/SCSS.
+
+**AI-assisted development:** Claude Code, Cursor, GitHub Copilot.
+
+**Architecture:** micro-frontends, Nx monorepo, SSR/SSG, component libraries, real-time apps (WebSocket).
 
 ## Personal project
 
-[Band Rehearsal Helper](https://peteichuk.github.io/band-rehearsal-helper/) is an app for bands that I build in my own time: chord transposition and diagrams, a metronome, setlists and a live mode. It also works offline.
+[Band Rehearsal Helper](https://peteichuk.github.io/band-rehearsal-helper/) is a serverless PWA for bands to manage their repertoire, transpose chords and rehearse. It has chord diagrams for 6 instruments, a metronome, setlists and a Play mode, works offline and speaks 10 languages.
